@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safoof | FFXIV gposes</title>
+<meta name="description" content="Safoof's Final Fantasy XIV gpose gallery.">
+<meta name="theme-color" content="#050816">
+<meta property="og:title" content="Safoof | FFXIV gposes">
+<meta property="og:description" content="Welcome to my Gallery :)">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://safoof.github.io/ffxiv/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <img class="portrait" src="images/portrait.webp" width="1100" height="1400" alt="Safoof's character in a blue cape, standing in front of a nebula" fetchpriority="high">
+  <div class="intro">
+    <h1>Safoof</h1>
+    <p class="blurb">Welcome to my Gallery :)</p>
+    <dl class="facts">
+      <div>
+        <dt>Commissions</dt>
+        <dd id="status" class="status"></dd>
+      </div>
+      <div>
+        <dt>Discord</dt>
+        <dd><button id="discord" class="copy" type="button"><span class="handle"></span><span class="hint" aria-live="polite">Copy</span></button></dd>
+      </div>
+    </dl>
+    <a class="enter" href="#gallery">See the gallery</a>
+  </div>
+  <a class="cue" href="#gallery"><span>Scroll down</span><i></i><svg viewBox="0 0 24 14" aria-hidden="true"><path d="M3 3l9 8 9-8"/></svg></a>
+</header>
+
+<main id="gallery">
+  <div class="bar">
+    <h2>Gallery</h2>
+    <div class="views" role="group" aria-label="Gallery view">
+      <button type="button" data-view="sets" aria-pressed="true">Sets</button>
+      <button type="button" data-view="all" aria-pressed="false">Every shot</button>
+    </div>
+  </div>
+  <div id="grid" class="grid"></div>
+  <noscript><p>The gallery needs JavaScript to load the photos.</p></noscript>
+</main>
+
+<footer>
+  <p>FINAL FANTASY XIV © SQUARE ENIX</p>
+  <a href="#">Back to top</a>
+</footer>
+
+<dialog id="viewer" aria-label="Photo viewer">
+  <img id="photo" alt="">
+  <p id="count" class="count" aria-live="polite"></p>
+  <button type="button" class="nav close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button type="button" class="nav prev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button type="button" class="nav next" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+</dialog>
+
+<script src="config.js"></script>
+<script src="gallery.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
